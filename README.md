@@ -1,7 +1,7 @@
 # CSVP - Colloquy's Skyrim Vanilla Plus
 Wabbajack Modlist Installer by **TheConversation**.
 
-![banner image](https://staticdelivery.nexusmods.com/mods/1704/images/headers/135701_1757861613.jpg)
+![banner image](https://staticdelivery.nexusmods.com/mods/1704/images/headers/135701_1796533898.jpg)
 
 <table style="border: none;">
 <tr>
@@ -36,11 +36,11 @@ Colloquy's Skyrim Vanilla Plus is a modlist based on the visuals offered by 'Nex
 
 Owing to the need to clean master files and certain errors with Wabbajack, CSVP only supports **English Steam** versions of Skyrim Special Edition. **GOG and other Languages are not supported**.
 
-:warning: **CSVP REQUIRES YOUR SKYRIM VERSION TO BE UPDATED TO 1.6.1170 AND THIS IS THE GAME VERSION THAT THE MODLIST RUNS ON**
+:warning: **CSVP REQUIRES YOUR STEAM SKYRIM VERSION TO BE UP-TO-DATE SO WABBAJACK CAN DOWNGRADE TO 1.6.1170 WHICH IS THE GAME VERSION THAT THE MODLIST RUNS ON**
 
 ### Recommended System Requirements
 
-CSVP requires a mid-tier modern system to run to its fullest potential. The recommended specs given below are based on utilizing the ENB in the list. For community shaders, you can subtract a little bit from them. Users have reported being able to run on hardware slightly lower than this, however your mileage may vary.
+CSVP requires a mid-tier modern system to run to its fullest potential. The recommended specs given below are based on utilizing the Effect 11 Preset in the list. Users have reported being able to run on hardware slightly lower than this, however your mileage may vary.
 
 | Component    | Recommended for Main | 
 |:------------:|:-------------:|
@@ -56,12 +56,11 @@ CSVP requires a mid-tier modern system to run to its fullest potential. The reco
 
 | Profile | Download Size  | Install Size | Total | Count | 
 |:-------:|:--------------:|:------------:|:-----:|:------|
-| Main    | ~147GB         | ~178GB       |~325GB | 1870 Mods, 1370  Plugins, 126 ESPs
-| PERF    | ~133GB         | ~183GB       |~316GB | 1846 Mods, 1294 Plugins, 125 ESPs
+| Main    | ~160GB         | ~230GB       |~390GB | 1894 Mods, 1398  Plugins, 122 ESPs
 
 Only, Windows 10 and 11 work with Wabbajack fully. LTSC, special variants, lightened editions or any other modified variant **WILL NOT WORK**. Your windows version **must be 21H2 or newer** to run both Wabbajack and CSVP.
 
-Running the list from Hard Disk Drives or external drives is **STRONGLY ADVISED AGAINST**. A lot of content is swapped at game run time and, as a result, fast storage and RAM are needed. If storage space is a concern, you are able to move or delete the Downloads folder post-install.
+Running the list from Hard Disk Drives or external drives is **STRONGLY ADVISED AGAINST**. A lot of content is swapped at game run time and, as a result, fast storage and RAM are needed. If storage space is a concern, the Downloads folder can be on a separate drive and you are able to move or delete the Downloads folder post-install.
 
 ----------------------------------------------------
 
@@ -140,11 +139,11 @@ CSVP also utilizes Root Builder alongside Stock Game to enable easier management
 ## Starting up the list:
 Open the installation folder and double-click on the program called ModOrganizer.exe.
 
-**Warning:** The first time you open Mod Organizer 2 the CC Files will not be in their Separator. In the left panel, place them in the "CORE FILES" Separator (above the 'Cleaned Plugins' Mod so it can overwrite them), this is optional but will look cleaner.
-
 Widescreen Users should pay attention to the noted Separators and Mods to ensure everything will be correct upon loading in.
 
-Make sure the dropdown box on the right is set to 'CSVP - A NGVO Fork' and press the Run button.
+Everything in the 'Not Installed Yet' Separator at the Bottom can be moved to 'The Basement' Separator, these are the files that aren't required by whichever profile you use.
+
+Make sure the dropdown box on the right is set to 'CSVP' and press the Run button.
 
 ----------------------------------------------------
 
@@ -163,7 +162,7 @@ Dying and then reloading CAN cause crashes with Dyndolod DLL NG. The alternative
 ----------------------------------------------------
 
 ## Post-Game (OPTIONAL STEPS)
-Closing the game after loading up for the first time, you will have a notification in the top right regarding files in your Overwrite. SKSE, ShaderCache, and MCM related files can be dragged to the 'CSVP - MCM & INI Settings' Mod in the Outputs Separator. KiLoader related files can be dragged to the 'KiLoader Output' Mod in the Outputs Separator.
+Closing the game after loading up for the first time, you will have a notification in the top right regarding files in your Overwrite. SKSE and MCM related files can be dragged to the 'CSVP - MCM & INI Settings' Mod in the Outputs Separator. ShaderCache files can be moved to the 'Shader Cache' mod in the Effect 11 Separator.
 
 The folder marked 'textures' in your Overwrite folder is generated by PhotoMode, it will always regenerate after every session so deleting it is completely optional and would only be for the sake of having zero notifications.
 
