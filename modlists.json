@@ -22,24 +22,24 @@
     "links": {
       "image": "https://staticdelivery.nexusmods.com/images/1704/13165815-1760406398.png",
       "readme": "https://github.com/Colloquy99/CSVP/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/CSVP - A NGVO Fork.wabbajack_d6fe479f-07a3-45d9-8a3d-5b07ef817270",
+      "download": "https://authored-files.wabbajack.org/CSVP - A NGVO Fork.wabbajack_80305f99-b606-4af2-926b-6c830eb6b509",
       "machineURL": "CSVP",
       "discordURL": "https://discord.gg/bungalo",
       "websiteURL": "",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "5/vd+AuvwDU=",
-      "Size": 1734007568,
-      "NumberOfArchives": 2070,
-      "SizeOfArchives": 158647575289,
-      "NumberOfInstalledFiles": 231650,
-      "SizeOfInstalledFiles": 196914284753,
-      "TotalSize": 355561860042
+      "Hash": "/VfuuGSF75g=",
+      "Size": 10300911692,
+      "NumberOfArchives": 2091,
+      "SizeOfArchives": 189184099994,
+      "NumberOfInstalledFiles": 326407,
+      "SizeOfInstalledFiles": 249736505267,
+      "TotalSize": 438920605261
     },
-    "version": "2.9.6",
+    "version": "3.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-08-27T22:24:27.5477253Z",
+    "dateUpdated": "2026-12-06T07:06:17.3643529Z",
     "repositoryName": ""
   }
 ]
